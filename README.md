@@ -404,13 +404,3 @@ These improvements would make the service more suitable for sustained use with l
 Working on this project reinforced that geospatial processing involves more than reading a file and calling an area or length function. The CRS determines how coordinates should be interpreted, geometry types determine which calculations are meaningful, and file-processing code needs to account for malformed data and resource limits.
 
 It also highlighted the importance of testing failure cases, not just successful uploads. Validating archive contents, cleaning up temporary files, converting attributes into JSON-safe values, and returning predictable error responses all contribute to making a backend service more reliable.
-
-## Project status
-
-The core assignment requirements are implemented, and the current automated test suite passes all 28 tests.
-
-The project is a focused backend implementation intended to demonstrate API development, geospatial data handling, measurement calculations, input validation, and testing. The limitations above identify areas for further development rather than features already implemented.
-
-## License
-
-No license has been specified yet. Add a license if you intend to permit reuse or distribution of the project.
